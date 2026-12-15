@@ -46,6 +46,25 @@ The stack below reflects my production experience and wider technical toolkit; f
 ![MCP](https://img.shields.io/badge/MCP-171717?style=flat-square)
 ![LLM Evaluation](https://img.shields.io/badge/LLM%20Evaluation-8B5CF6?style=flat-square)
 
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square)
+![Gemini](https://img.shields.io/badge/Gemini-4285F4?style=flat-square)
+![LlamaIndex](https://img.shields.io/badge/LlamaIndex-7C3AED?style=flat-square)
+![Tool Calling](https://img.shields.io/badge/Tool%20Calling-0891B2?style=flat-square)
+![Structured Outputs](https://img.shields.io/badge/Structured%20Outputs-DB2777?style=flat-square)
+![Prompt Engineering](https://img.shields.io/badge/Prompt%20Engineering-9333EA?style=flat-square)
+![Human-in-the-Loop](https://img.shields.io/badge/Human--in--the--Loop-D97706?style=flat-square)
+
+### Retrieval & knowledge engineering
+
+![Hybrid Search](https://img.shields.io/badge/Hybrid%20Search-2563EB?style=flat-square)
+![BM25](https://img.shields.io/badge/BM25-0D9488?style=flat-square)
+![Embeddings](https://img.shields.io/badge/Embeddings-7C3AED?style=flat-square)
+![Reranking](https://img.shields.io/badge/Reranking-DB2777?style=flat-square)
+![Document Chunking](https://img.shields.io/badge/Document%20Chunking-EA580C?style=flat-square)
+![Metadata Filtering](https://img.shields.io/badge/Metadata%20Filtering-0284C7?style=flat-square)
+![Source Citations](https://img.shields.io/badge/Source%20Citations-059669?style=flat-square)
+![pgvector](https://img.shields.io/badge/pgvector-336791?style=flat-square)
+
 ### Semantic search & data
 
 ![OpenSearch](https://img.shields.io/badge/OpenSearch-005EB8?style=flat-square&logo=opensearch&logoColor=white)
@@ -57,6 +76,17 @@ The stack below reflects my production experience and wider technical toolkit; f
 ![ChromaDB](https://img.shields.io/badge/ChromaDB-E11D48?style=flat-square)
 ![Pinecone](https://img.shields.io/badge/Pinecone-7C3AED?style=flat-square)
 
+### Data engineering & streaming
+
+![Apache Spark](https://img.shields.io/badge/Apache%20Spark-E25A1C?style=flat-square)
+![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=flat-square)
+![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=flat-square)
+![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-231F20?style=flat-square)
+![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-017CEE?style=flat-square)
+![ETL / ELT](https://img.shields.io/badge/ETL%20%2F%20ELT-0D9488?style=flat-square)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square)
+
 ### Programming & APIs
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
@@ -65,6 +95,12 @@ The stack below reflects my production experience and wider technical toolkit; f
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
 ![REST APIs](https://img.shields.io/badge/REST%20APIs-0E7490?style=flat-square)
+
+![Async Python](https://img.shields.io/badge/Async%20Python-3776AB?style=flat-square)
+![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=flat-square)
+![API Integration](https://img.shields.io/badge/API%20Integration-0891B2?style=flat-square)
+![Retries & Timeouts](https://img.shields.io/badge/Retries%20%26%20Timeouts-D97706?style=flat-square)
+![Circuit Breakers](https://img.shields.io/badge/Circuit%20Breakers-7C3AED?style=flat-square)
 
 ### Machine Learning
 
@@ -87,6 +123,15 @@ The stack below reflects my production experience and wider technical toolkit; f
 ![ECS](https://img.shields.io/badge/ECS-E97200?style=flat-square)
 ![CloudWatch](https://img.shields.io/badge/CloudWatch-E7157B?style=flat-square)
 
+![Amazon S3](https://img.shields.io/badge/Amazon%20S3-569A31?style=flat-square)
+![API Gateway](https://img.shields.io/badge/API%20Gateway-FF4F8B?style=flat-square)
+![EventBridge](https://img.shields.io/badge/EventBridge-FF4F8B?style=flat-square)
+![ECS Fargate](https://img.shields.io/badge/ECS%20Fargate-FF9900?style=flat-square)
+![CI/CD](https://img.shields.io/badge/CI%2FCD-2088FF?style=flat-square)
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square)
+![Helm](https://img.shields.io/badge/Helm-0F1689?style=flat-square)
+![Azure DevOps](https://img.shields.io/badge/Azure%20DevOps-0078D7?style=flat-square)
+
 ### AI Reliability & Security
 
 ![Pytest](https://img.shields.io/badge/Pytest-0F766E?style=flat-square)
@@ -94,6 +139,14 @@ The stack below reflects my production experience and wider technical toolkit; f
 ![Retrieval Evaluation](https://img.shields.io/badge/Retrieval%20Evaluation-0F766E?style=flat-square)
 ![Observability](https://img.shields.io/badge/Observability-0F766E?style=flat-square)
 ![IAM & SSO](https://img.shields.io/badge/IAM%20%26%20SSO-0F766E?style=flat-square)
+
+![RAGAS](https://img.shields.io/badge/RAGAS-7C3AED?style=flat-square)
+![DeepEval](https://img.shields.io/badge/DeepEval-DB2777?style=flat-square)
+![TruLens](https://img.shields.io/badge/TruLens-0891B2?style=flat-square)
+![Human Review](https://img.shields.io/badge/Human%20Review-D97706?style=flat-square)
+![OAuth 2.0](https://img.shields.io/badge/OAuth%202.0-2563EB?style=flat-square)
+![JWT](https://img.shields.io/badge/JWT-9333EA?style=flat-square)
+![Cost Monitoring](https://img.shields.io/badge/Cost%20Monitoring-059669?style=flat-square)
 
 ### AI-assisted engineering
 
