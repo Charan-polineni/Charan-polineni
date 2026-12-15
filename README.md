@@ -162,7 +162,7 @@ Azure AI service concepts (production cloud experience is primarily AWS).
 
 | Credential | Type |
 | :--- | :--- |
-| ![AWS](https://img.shields.io/badge/AWS-FF9900?style=flat-square&logo=amazonwebservices&logoColor=white) **AWS Certified Machine Learning Engineer – Associate** | Certification |
+| ![AWS](https://img.shields.io/badge/AWS-FF9900?style=flat-square&logo=amazonwebservices&logoColor=white) **[AWS Certified Machine Learning Engineer – Associate](https://www.credly.com/badges/3e0c7972-c210-4d42-933f-f0ea28167964/public_url)** | Certification |
 | ![Oracle](https://img.shields.io/badge/Oracle-C74634?style=flat-square) **Oracle Agentic AI Foundations Associate** | Certification |
 | ![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white) **Databricks Generative AI Fundamentals** | Learning credential |
 
