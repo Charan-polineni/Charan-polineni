@@ -4,7 +4,7 @@
 
 ### Senior AI/ML Engineer | Generative AI · Agentic AI · RAG · MLOps
 
-**9+ years in technology · Enterprise AI assistants, grounded retrieval and production ML**
+**9+ years in technology · Grounded retrieval, Python engineering and production ML**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Agentic AI](https://img.shields.io/badge/Agentic%20AI-6957D8?style=flat-square)
@@ -15,12 +15,27 @@
 
 ---
 
+## Featured portfolio — resume-aligned projects
+
+Start here to review runnable personal demonstrations of the engineering patterns described in my resume.
+
+| Project | What you can verify | Evidence |
+| --- | --- | --- |
+| **[Energy RAG Assistant](https://github.com/Charan-polineni/energy-rag-assistant)** | Local evidence API, BM25 retrieval, optional query expansion, citations and abstention | [Architecture and quick start](https://github.com/Charan-polineni/energy-rag-assistant#run-the-local-http-demo) · [CI](https://github.com/Charan-polineni/energy-rag-assistant/actions) |
+| **[Fraud Detection ML Pipeline](https://github.com/Charan-polineni/fraud-detection-nn)** | Synthetic imbalanced classification, training, held-out evaluation and scoring | [Reproduce the pipeline](https://github.com/Charan-polineni/fraud-detection-nn#readme) |
+| **[Agentic AI Compliance Assistant](https://github.com/Charan-polineni/agentic-ai-compliance-assistant)** | Fictional policy selection, deterministic evidence checks, structured findings and human oversight | [Runnable demo and tests](https://github.com/Charan-polineni/agentic-ai-compliance-assistant#verify) · [CI](https://github.com/Charan-polineni/agentic-ai-compliance-assistant/actions) |
+
+Additional prototypes: [Banking AI Chatbot](https://github.com/Charan-polineni/banking--ai-chatbot) (keyword routing, not a connected bank agent) and [Resilient API Monitor](https://github.com/Charan-polineni/resilient-api-monitor) (local service monitoring).
+
+These are personal portfolio demonstrations using synthetic or fictional data, separate from employer systems. They illustrate relevant patterns, not copies of production projects; capability, limitations and AI-assisted development are documented in the repositories.
+
 ## About me
 
 I'm an AI/ML engineer with 9+ years in technology, from Python application development to machine learning and enterprise generative AI.
 
 - **Enterprise AI:** My production experience includes Claude on Amazon Bedrock, RAG pipelines, semantic search and multi-turn conversation management.
 - **Engineering:** I build Python APIs and cloud-based ML services with an emphasis on deployment, testing, monitoring and maintainability.
+- **Applied machine learning:** Loan risk scoring, fraud detection and telecom anomaly detection are core experience areas; portfolio demonstrations use synthetic data.
 - **Reliable AI:** I focus on grounded answers, retrieval evaluation, latency, cost, least-privilege access and human oversight.
 - **Currently exploring:** Agent orchestration, Model Context Protocol (MCP), and practical LLM evaluation through personal projects and ongoing learning.
 
@@ -165,19 +180,6 @@ Azure AI service concepts (production cloud experience is primarily AWS).
 | ![AWS](https://img.shields.io/badge/AWS-FF9900?style=flat-square&logo=amazonwebservices&logoColor=white) **[AWS Certified Machine Learning Engineer – Associate](https://www.credly.com/badges/3e0c7972-c210-4d42-933f-f0ea28167964/public_url)** | Certification |
 | ![Oracle](https://img.shields.io/badge/Oracle-C74634?style=flat-square) **[Oracle Agentic AI Foundations Associate](https://catalog-education.oracle.com/ords/certview/sharebadge?id=D59E05D0965F08F7DAE878ACB6483A988C23D735DFE7BE2428B26C21C24365CD)** | Certification |
 | ![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white) **[Databricks Generative AI Fundamentals](https://credentials.databricks.com/fdc06be3-6b26-4265-89a7-557dda130551)** | Learning credential |
-
----
-
-## Featured projects
-
-| Project | Focus |
-| --- | --- |
-| [Energy RAG Assistant](https://github.com/Charan-polineni/energy-rag-assistant) | Python retrieval prototype with BM25 ranking, source citations, bounded evidence and automated tests. |
-| [Agentic AI Compliance Assistant](https://github.com/Charan-polineni/agentic-ai-compliance-assistant) | Policy-based vendor review, structured outputs, and human oversight using fictional data. |
-| [Fraud Detection Neural Network](https://github.com/Charan-polineni/fraud-detection-nn) | Synthetic-data ML workflow covering training, evaluation and inference. |
-| [Banking AI Chatbot](https://github.com/Charan-polineni/banking--ai-chatbot) | Lightweight Python inquiry-routing prototype with predefined responses. |
-
-These personal portfolio projects are demonstration work, separate from employer systems. Development may include AI-assisted implementation; repository documentation describes the actual scope and limitations.
 
 ---
 
