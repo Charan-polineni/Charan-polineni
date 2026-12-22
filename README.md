@@ -64,13 +64,54 @@ I'm an AI/ML engineer with 9+ years in technology, from Python application devel
 
 ## 🧰 Core technology stack
 
-**AI / GenAI:** Python · LLMs · RAG · Amazon Bedrock · Claude · LangChain · LangGraph · Prompt Engineering · Structured Outputs · Tool Calling · MCP
+### AI, GenAI & Agentic AI
 
-**Retrieval & data:** OpenSearch · BM25 · Vector Search concepts · Embeddings · Reranking concepts · PostgreSQL · MongoDB · Redis · Pandas · NumPy
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![LLMs](https://img.shields.io/badge/LLMs-6E40C9?style=for-the-badge)
+![Generative AI](https://img.shields.io/badge/Generative%20AI-8B5CF6?style=for-the-badge)
+![RAG](https://img.shields.io/badge/RAG-0F766E?style=for-the-badge)
+![Amazon Bedrock](https://img.shields.io/badge/Amazon%20Bedrock-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge)
+![LangGraph](https://img.shields.io/badge/LangGraph-2563EB?style=for-the-badge)
+![MCP](https://img.shields.io/badge/Model%20Context%20Protocol-475569?style=for-the-badge)
+![Prompt Engineering](https://img.shields.io/badge/Prompt%20Engineering-7C3AED?style=for-the-badge)
+![Tool Calling](https://img.shields.io/badge/Tool%20Calling-0E7490?style=for-the-badge)
+![Structured Outputs](https://img.shields.io/badge/Structured%20Outputs-0F766E?style=for-the-badge)
 
-**ML / MLOps:** scikit-learn · PyTorch · TensorFlow · SageMaker · MLflow · Model Evaluation · Feature Engineering · Experiment Tracking
+### Retrieval, search & data
 
-**Cloud & engineering:** AWS · Azure AI services · Docker · FastAPI · Flask · REST APIs · Git · GitHub Actions · CI/CD · Terraform · Linux
+![OpenSearch](https://img.shields.io/badge/Amazon%20OpenSearch-005EB8?style=for-the-badge&logo=opensearch&logoColor=white)
+![BM25](https://img.shields.io/badge/BM25-334155?style=for-the-badge)
+![Embeddings](https://img.shields.io/badge/Embeddings-7C3AED?style=for-the-badge)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+
+### Machine learning & MLOps
+
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![Amazon SageMaker](https://img.shields.io/badge/Amazon%20SageMaker-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white)
+![Model Evaluation](https://img.shields.io/badge/Model%20Evaluation-0F766E?style=for-the-badge)
+![Feature Engineering](https://img.shields.io/badge/Feature%20Engineering-2563EB?style=for-the-badge)
+
+### Cloud, APIs & engineering
+
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+![Azure AI](https://img.shields.io/badge/Azure%20AI-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![REST APIs](https://img.shields.io/badge/REST%20APIs-0A7B83?style=for-the-badge)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=for-the-badge&logo=terraform&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
 <sub>Badges and skills below are grouped by relevance. They represent experience and working knowledge at different depths—not a claim of equal production expertise across every tool.</sub>
 
