@@ -15,6 +15,14 @@
 
 </div>
 
+
+
+## 🌐 Connect
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Charan-polineni)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:charanv740@gmail.com)
+[![Portfolio repositories](https://img.shields.io/badge/Explore%20Projects-0A7B83?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Charan-polineni?tab=repositories)
+
 ---
 
 ## Featured portfolio — engineering evidence
@@ -52,6 +60,19 @@ I'm an AI/ML engineer with 9+ years in technology, from Python application devel
 - **Applied machine learning:** Loan risk scoring, fraud detection and telecom anomaly detection are core experience areas; portfolio demonstrations use synthetic data.
 - **Reliable AI:** I focus on grounded answers, retrieval evaluation, latency, cost, least-privilege access and human oversight.
 - **Currently exploring:** Agent orchestration, Model Context Protocol (MCP), and practical LLM evaluation through personal projects and ongoing learning.
+
+
+## 🧰 Core technology stack
+
+**AI / GenAI:** Python · LLMs · RAG · Amazon Bedrock · Claude · LangChain · LangGraph · Prompt Engineering · Structured Outputs · Tool Calling · MCP
+
+**Retrieval & data:** OpenSearch · BM25 · Vector Search concepts · Embeddings · Reranking concepts · PostgreSQL · MongoDB · Redis · Pandas · NumPy
+
+**ML / MLOps:** scikit-learn · PyTorch · TensorFlow · SageMaker · MLflow · Model Evaluation · Feature Engineering · Experiment Tracking
+
+**Cloud & engineering:** AWS · Azure AI services · Docker · FastAPI · Flask · REST APIs · Git · GitHub Actions · CI/CD · Terraform · Linux
+
+<sub>Badges and skills below are grouped by relevance. They represent experience and working knowledge at different depths—not a claim of equal production expertise across every tool.</sub>
 
 ## Engineering focus
 
@@ -189,6 +210,19 @@ The stack below reflects my production experience and wider technical toolkit; f
 Azure AI service concepts (production cloud experience is primarily AWS).
 
 </details>
+
+
+## 📊 GitHub activity
+
+<div align="center">
+
+[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Charan-polineni&show_icons=true&hide_border=true&rank_icon=github&theme=transparent)](https://github.com/Charan-polineni)
+[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Charan-polineni&layout=compact&hide_border=true&theme=transparent)](https://github.com/Charan-polineni?tab=repositories)
+[![Contribution Streak](https://streak-stats.demolab.com?user=Charan-polineni&hide_border=true&theme=transparent)](https://github.com/Charan-polineni)
+
+</div>
+
+<sub>These cards are dynamically generated from public GitHub activity and repository metadata. They are supplementary profile visuals; the featured projects and reproducible evidence above are the primary portfolio proof.</sub>
 
 ## Certifications & learning credentials
 
