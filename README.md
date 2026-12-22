@@ -31,21 +31,13 @@ I prioritize projects that can be cloned, run, tested and inspected. These are i
 
 | Project | Evidence | Important boundary |
 | --- | --- | --- |
-| Energy RAG | **0.80 Hit Rate@3** and **0.80 MRR@3** on five labeled synthetic questions; two out-of-scope queries return no hits. The dependency-free suite has passed **34 tests** on Python 3.9 and 3.12. | Tiny lexical-retrieval fixture—not a production benchmark, semantic-search result or LLM answer-quality claim. |
+| Energy RAG | **0.80 Hit Rate@3** and **0.80 MRR@3** on five labeled synthetic questions; two out-of-scope queries return no hits. The dependency-free suite has passed **34 tests** on Python 3.9 and 3.12. | Tiny lexical-retrieval fixture—not a production benchmark, semantic-search result or LLM answer-quality claim. [Reproduce locally](https://github.com/Charan-polineni/energy-rag-assistant#quick-start). |
 | Fraud detection | On one 10,000-row synthetic test split, the validation-selected neural network recorded **0.913 F1**, **0.870 recall** and **0.997 ROC-AUC**. | Deliberately separable synthetic data; not a real-world fraud-performance claim. |
 | Compliance assistant | Tests exercise conditional controls, complete/missing evidence, malformed input and CLI behavior. | Rules-based prototype; no LLM, legal advice or automated final compliance decision. |
 
 ### Energy RAG — architecture at a glance
 
-```mermaid
-flowchart LR
-    A["Fictional source documents"] --> B["Chunk and index"]
-    Q["Question"] --> C["BM25 retrieval"]
-    B --> C
-    C --> D["Bounded evidence + source offsets"]
-    D --> E["Cited evidence response"]
-    D --> F["Abstain when evidence is missing"]
-```
+[![Energy RAG Assistant architecture](https://raw.githubusercontent.com/Charan-polineni/energy-rag-assistant/main/docs/architecture.svg)](https://github.com/Charan-polineni/energy-rag-assistant)
 
 Additional prototypes: [Banking AI Chatbot](https://github.com/Charan-polineni/banking--ai-chatbot) (keyword routing; not a connected bank agent) and [Resilient API Monitor](https://github.com/Charan-polineni/resilient-api-monitor) (local service monitoring).
 
