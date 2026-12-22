@@ -35,6 +35,17 @@ I prioritize projects that can be cloned, run, tested and inspected. These are i
 | **[Fraud Detection ML Pipeline](https://github.com/Charan-polineni/fraud-detection-nn)** | 50,000 synthetic transactions, leakage-aware train/validation/test split, training-only resampling, validation-based threshold selection and held-out evaluation. | [Metrics, confusion matrix & reproduction steps](https://github.com/Charan-polineni/fraud-detection-nn#readme) |
 | **[Agentic AI Compliance Assistant](https://github.com/Charan-polineni/agentic-ai-compliance-assistant)** | Deterministic plan–evaluate–report workflow, structured findings, input validation and human review boundaries. | [Architecture, demo & tests](https://github.com/Charan-polineni/agentic-ai-compliance-assistant#readme) · [CI](https://github.com/Charan-polineni/agentic-ai-compliance-assistant/actions) |
 
+### Inspect the implementation — code, tests & CI
+
+These links take reviewers directly to the implementation and its validation—not just project summaries.
+
+| Engineering area | Open the implementation | Open the validation |
+| --- | --- | --- |
+| **Grounded retrieval & ranking** | [BM25 source index](https://github.com/Charan-polineni/energy-rag-assistant/blob/main/source_index.py) · [evidence budgeting & citations](https://github.com/Charan-polineni/energy-rag-assistant/blob/main/context.py) | [retrieval tests](https://github.com/Charan-polineni/energy-rag-assistant/blob/main/test_source_index.py) · [benchmark code](https://github.com/Charan-polineni/energy-rag-assistant/blob/main/benchmark.py) |
+| **API contracts & safe abstention** | [HTTP API implementation](https://github.com/Charan-polineni/energy-rag-assistant/blob/main/api.py) · [answer assembly](https://github.com/Charan-polineni/energy-rag-assistant/blob/main/answer.py) | [API tests](https://github.com/Charan-polineni/energy-rag-assistant/blob/main/test_api.py) · [Python CI workflow](https://github.com/Charan-polineni/energy-rag-assistant/blob/main/.github/workflows/tests.yml) |
+| **Fraud ML evaluation discipline** | [training & validation-based model selection](https://github.com/Charan-polineni/fraud-detection-nn/blob/main/src/train.py) · [inference path](https://github.com/Charan-polineni/fraud-detection-nn/blob/main/src/predict.py) | [pipeline regression tests](https://github.com/Charan-polineni/fraud-detection-nn/blob/main/tests/test_pipeline.py) · [generated metrics](https://github.com/Charan-polineni/fraud-detection-nn/blob/main/results/metrics.json) · [CI workflow](https://github.com/Charan-polineni/fraud-detection-nn/blob/main/.github/workflows/tests.yml) |
+| **Agent-style policy workflow & human review** | [deterministic plan/evaluate/report implementation](https://github.com/Charan-polineni/agentic-ai-compliance-assistant/blob/main/compliance_assistant.py) · [sample intake](https://github.com/Charan-polineni/agentic-ai-compliance-assistant/blob/main/sample_vendor.json) | [input, control and CLI tests](https://github.com/Charan-polineni/agentic-ai-compliance-assistant/blob/main/test_compliance_assistant.py) · [CI workflow](https://github.com/Charan-polineni/agentic-ai-compliance-assistant/blob/main/.github/workflows/tests.yml) |
+
 ### Selected, reproducible results
 
 | Project | Evidence | Important boundary |
