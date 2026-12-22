@@ -11,23 +11,45 @@
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
 ![RAG](https://img.shields.io/badge/RAG-0F766E?style=flat-square)
 
+[![Python validation](https://github.com/Charan-polineni/energy-rag-assistant/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/Charan-polineni/energy-rag-assistant/actions/workflows/tests.yml)
+
 </div>
 
 ---
 
-## Featured portfolio — resume-aligned projects
+## Featured portfolio — engineering evidence
 
-Start here to review runnable personal demonstrations of the engineering patterns described in my resume.
+I prioritize projects that can be cloned, run, tested and inspected. These are independent portfolio demonstrations—not employer code or claims about production deployment.
 
-| Project | What you can verify | Evidence |
+| Project | Engineering work you can inspect | Reproducible evidence |
 | --- | --- | --- |
-| **[Energy RAG Assistant](https://github.com/Charan-polineni/energy-rag-assistant)** | Local evidence API, BM25 retrieval, optional query expansion, citations and abstention | [Architecture and quick start](https://github.com/Charan-polineni/energy-rag-assistant#run-the-local-http-demo) · [CI](https://github.com/Charan-polineni/energy-rag-assistant/actions) |
-| **[Fraud Detection ML Pipeline](https://github.com/Charan-polineni/fraud-detection-nn)** | Synthetic imbalanced classification, training, held-out evaluation and scoring | [Reproduce the pipeline](https://github.com/Charan-polineni/fraud-detection-nn#readme) |
-| **[Agentic AI Compliance Assistant](https://github.com/Charan-polineni/agentic-ai-compliance-assistant)** | Fictional policy selection, deterministic evidence checks, structured findings and human oversight | [Runnable demo and tests](https://github.com/Charan-polineni/agentic-ai-compliance-assistant#verify) · [CI](https://github.com/Charan-polineni/agentic-ai-compliance-assistant/actions) |
+| **[Energy RAG Assistant](https://github.com/Charan-polineni/energy-rag-assistant)** <br> <sub>Flagship · evidence-first retrieval</sub> | BM25 over named documents, source offsets, bounded evidence, citation-preserving responses, explicit abstention and a loopback HTTP API. | [Architecture & quick start](https://github.com/Charan-polineni/energy-rag-assistant#readme) · [Benchmark methodology](https://github.com/Charan-polineni/energy-rag-assistant#measure-retrieval-on-the-demo-data) · [CI history](https://github.com/Charan-polineni/energy-rag-assistant/actions) |
+| **[Fraud Detection ML Pipeline](https://github.com/Charan-polineni/fraud-detection-nn)** | 50,000 synthetic transactions, leakage-aware train/validation/test split, training-only resampling, validation-based threshold selection and held-out evaluation. | [Metrics, confusion matrix & reproduction steps](https://github.com/Charan-polineni/fraud-detection-nn#readme) |
+| **[Agentic AI Compliance Assistant](https://github.com/Charan-polineni/agentic-ai-compliance-assistant)** | Deterministic plan–evaluate–report workflow, structured findings, input validation and human review boundaries. | [Architecture, demo & tests](https://github.com/Charan-polineni/agentic-ai-compliance-assistant#readme) · [CI](https://github.com/Charan-polineni/agentic-ai-compliance-assistant/actions) |
 
-Additional prototypes: [Banking AI Chatbot](https://github.com/Charan-polineni/banking--ai-chatbot) (keyword routing, not a connected bank agent) and [Resilient API Monitor](https://github.com/Charan-polineni/resilient-api-monitor) (local service monitoring).
+### Selected, reproducible results
 
-These are personal portfolio demonstrations using synthetic or fictional data, separate from employer systems. They illustrate relevant patterns, not copies of production projects; capability, limitations and AI-assisted development are documented in the repositories.
+| Project | Evidence | Important boundary |
+| --- | --- | --- |
+| Energy RAG | **0.80 Hit Rate@3** and **0.80 MRR@3** on five labeled synthetic questions; two out-of-scope queries return no hits. The dependency-free suite has passed **34 tests** on Python 3.9 and 3.12. | Tiny lexical-retrieval fixture—not a production benchmark, semantic-search result or LLM answer-quality claim. |
+| Fraud detection | On one 10,000-row synthetic test split, the validation-selected neural network recorded **0.913 F1**, **0.870 recall** and **0.997 ROC-AUC**. | Deliberately separable synthetic data; not a real-world fraud-performance claim. |
+| Compliance assistant | Tests exercise conditional controls, complete/missing evidence, malformed input and CLI behavior. | Rules-based prototype; no LLM, legal advice or automated final compliance decision. |
+
+### Energy RAG — architecture at a glance
+
+```mermaid
+flowchart LR
+    A["Fictional source documents"] --> B["Chunk and index"]
+    Q["Question"] --> C["BM25 retrieval"]
+    B --> C
+    C --> D["Bounded evidence + source offsets"]
+    D --> E["Cited evidence response"]
+    D --> F["Abstain when evidence is missing"]
+```
+
+Additional prototypes: [Banking AI Chatbot](https://github.com/Charan-polineni/banking--ai-chatbot) (keyword routing; not a connected bank agent) and [Resilient API Monitor](https://github.com/Charan-polineni/resilient-api-monitor) (local service monitoring).
+
+**How to read this portfolio:** production experience is described separately in the About section; the repositories above demonstrate selected engineering patterns using synthetic or fictional data. Each project documents what is implemented, how to reproduce it, and what it does not claim.
 
 ## About me
 
@@ -47,7 +69,8 @@ I'm an AI/ML engineer with 9+ years in technology, from Python application devel
 | Hybrid search and RAG evaluation | Human oversight and guardrails | Monitoring and reproducible pipelines |
 | Amazon Bedrock and Claude | LangGraph and MCP exploration | Python APIs and AWS infrastructure |
 
-## Technical expertise
+<details>
+<summary><strong>Technical skills and tools</strong> — expand for the full stack</summary>
 
 The stack below reflects my production experience and wider technical toolkit; familiarity with a tool does not imply production deployment expertise.
 
@@ -172,6 +195,8 @@ The stack below reflects my production experience and wider technical toolkit; f
 ### Additional learning
 
 Azure AI service concepts (production cloud experience is primarily AWS).
+
+</details>
 
 ## Certifications & learning credentials
 
