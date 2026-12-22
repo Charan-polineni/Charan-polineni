@@ -179,6 +179,8 @@ Azure AI service concepts (production cloud experience is primarily AWS).
 | :--- | :--- |
 | ![AWS](https://img.shields.io/badge/AWS-FF9900?style=flat-square&logo=amazonwebservices&logoColor=white) **[AWS Certified Machine Learning Engineer – Associate](https://www.credly.com/badges/3e0c7972-c210-4d42-933f-f0ea28167964/public_url)** | Certification |
 | ![Oracle](https://img.shields.io/badge/Oracle-C74634?style=flat-square) **[Oracle Agentic AI Foundations Associate](https://catalog-education.oracle.com/ords/certview/sharebadge?id=D59E05D0965F08F7DAE878ACB6483A988C23D735DFE7BE2428B26C21C24365CD)** | Certification |
+| ![Nebius](https://img.shields.io/badge/Nebius-111827?style=flat-square) **[Nebius AI CloudOps Engineer Certification – Associate](https://www.credly.com/earner/earned/share/3e9c449c-3d8b-4a45-a611-ee1ee133dd4a)** | Certification |
+| ![Nebius](https://img.shields.io/badge/Nebius-111827?style=flat-square) **[Nebius Certified Agentic AI Builder – Associate](https://www.credly.com/badges/ce0f18dd-e5f6-4b13-ad57-ead6bd8d2489)** | Certification |
 | ![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white) **[Databricks Generative AI Fundamentals](https://credentials.databricks.com/fdc06be3-6b26-4265-89a7-557dda130551)** | Learning credential |
 
 ---
