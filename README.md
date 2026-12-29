@@ -47,7 +47,7 @@ These links take reviewers directly to the implementation and its validation—n
 
 | Project | Evidence | Important boundary |
 | --- | --- | --- |
-| Energy RAG | **0.80 Hit Rate@3** and **0.80 MRR@3** on five labeled synthetic questions; two out-of-scope queries return no hits. The dependency-free suite and benchmark modes pass in GitHub Actions on Python 3.9 and 3.12. | Tiny synthetic retrieval fixture—not a production benchmark or LLM answer-quality claim. Optional Titan/Claude paths are not exercised by the zero-cost CI suite; fake-client tests validate adapter contracts without AWS calls. [Reproduce locally](https://github.com/Charan-polineni/energy-rag-assistant#quick-start). |
+| Energy RAG | On 32 EIA articles and 64 hand-labeled questions, **BM25 reached 0.98 Hit Rate@3 and 0.92 MRR@3**; **hybrid retrieval reached 1.00 and 0.91**. [Benchmark methodology and results](https://github.com/Charan-polineni/energy-rag-assistant/blob/main/benchmarks/eia/README.md) | Questions often reuse article wording, so scores may be optimistic. The vector baseline hashes words and character fragments and is not a trained semantic model. Hybrid found every source at rank 3 while BM25 ranked sources slightly better on average. |
 | Fraud detection | On one 10,000-row synthetic test split, the validation-selected neural network recorded **0.913 F1**, **0.870 recall** and **0.997 ROC-AUC**. | Deliberately separable synthetic data; not a real-world fraud-performance claim. |
 | Compliance assistant | Tests exercise conditional controls, complete/missing evidence, malformed input and CLI behavior. | Rules-based prototype; no LLM, legal advice or automated final compliance decision. |
 
