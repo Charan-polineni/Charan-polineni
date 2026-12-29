@@ -1,4 +1,4 @@
-# Charan Polineni
+# Charan Venkat Polineni
 
 **Senior AI/ML Engineer | RAG · Python · AWS · MLOps**
 
@@ -21,6 +21,14 @@ portfolio demonstrations using public or synthetic data.
 The EIA vector baseline uses hashed lexical features. Its questions often
 reuse article wording. The fraud dataset is synthetic and deliberately
 separable. These results do not establish production performance.
+
+## Professional experience
+
+- Senior AI/ML Engineer, BPX Energy | Jul 2025–Present
+- AI/ML Engineer, Federal Credit Union | Sep 2023–Jun 2025
+- AI/ML Engineer, First Citizen | Apr 2022–Aug 2023
+- Machine Learning Engineer, Parallel Wireless | Sep 2019–Jan 2022
+- Python Developer | Apr 2017–Jul 2019
 
 ## Skills
 
