@@ -92,18 +92,6 @@ I'm an AI/ML engineer with 9+ years in technology, from Python application devel
 
 Grounded retrieval, agent orchestration, Python APIs, cloud ML and evaluation.
 
-## 📊 GitHub activity
-
-<div align="center">
-
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Charan-polineni&show_icons=true&hide_border=true&rank_icon=github&theme=transparent)](https://github.com/Charan-polineni)
-[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Charan-polineni&layout=compact&hide_border=true&theme=transparent)](https://github.com/Charan-polineni?tab=repositories)
-[![Contribution Streak](https://streak-stats.demolab.com?user=Charan-polineni&hide_border=true&theme=transparent)](https://github.com/Charan-polineni)
-
-</div>
-
-<sub>These cards are dynamically generated from public GitHub activity and repository metadata. They are supplementary profile visuals; the featured projects and reproducible evidence above are the primary portfolio proof.</sub>
-
 ## Certifications & learning credentials
 
 | Credential | Type |
