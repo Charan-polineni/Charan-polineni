@@ -1,4 +1,4 @@
-# Charan Venkat Polineni
+# Charan Venky
 
 **Senior AI/ML Engineer | RAG · Python · AWS · MLOps**
 
