@@ -1,96 +1,36 @@
-<div align="center">
-
 # Charan Polineni
 
-### Senior AI/ML Engineer | Generative AI · Agentic AI · RAG · MLOps
+**Senior AI/ML Engineer | RAG · Python · AWS · MLOps**
 
-**9+ years in technology · Grounded retrieval, Python engineering and production ML**
+I have 9+ years in technology across Python development, machine learning
+and enterprise generative AI. My professional work includes energy-sector RAG,
+loan risk scoring and fraud detection. The projects below are independent
+portfolio demonstrations using public or synthetic data.
 
+[LinkedIn](https://www.linkedin.com/in/charan-venkat-8a3600362) ·
+[Email](mailto:charanv740@gmail.com)
 
-[![Python validation](https://github.com/Charan-polineni/energy-rag-assistant/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/Charan-polineni/energy-rag-assistant/actions/workflows/tests.yml)
+## Selected projects
 
-</div>
+| Project | Evidence |
+| --- | --- |
+| [Energy RAG Assistant](https://github.com/Charan-polineni/energy-rag-assistant) | On 32 EIA articles and 64 hand-labeled questions, BM25 achieved 0.98 Hit Rate@3 and 0.92 MRR@3. Hybrid RRF achieved 1.00 and 0.91. [Methodology and limitations](https://github.com/Charan-polineni/energy-rag-assistant/blob/main/benchmarks/eia/README.md). |
+| [Fraud Detection ML Pipeline](https://github.com/Charan-polineni/fraud-detection-nn) | Compared logistic regression and a neural network on synthetic transactions. The validation-selected network achieved 0.913 F1 on a 10,000-row held-out synthetic test split. [Evaluation protocol](https://github.com/Charan-polineni/fraud-detection-nn#evaluation-protocol). |
+| [Resilient API Monitor](https://github.com/Charan-polineni/resilient-api-monitor) | Concurrent endpoint checks with bounded retries, timeouts and SQLite history. [Local tests and design boundaries](https://github.com/Charan-polineni/resilient-api-monitor#tests). |
 
+The EIA vector baseline uses hashed lexical features. Its questions often
+reuse article wording. The fraud dataset is synthetic and deliberately
+separable. These results do not establish production performance.
 
+## Skills
 
-## 🌐 Connect
+Python, SQL, FastAPI, Flask, RAG, LangChain, Amazon Bedrock, SageMaker,
+scikit-learn, XGBoost, PyTorch, Docker, Terraform, MLflow and GitHub Actions.
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Charan-polineni)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:charanv740@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/charan-venkat-8a3600362)
-[![Portfolio repositories](https://img.shields.io/badge/Explore%20Projects-0A7B83?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Charan-polineni?tab=repositories)
+## Additional project
 
----
-
-## Featured portfolio — engineering evidence
-
-I prioritize projects that can be cloned, run, tested and inspected. These are independent portfolio demonstrations—not employer code or claims about production deployment.
-
-| Project | Engineering work you can inspect | Reproducible evidence |
-| --- | --- | --- |
-| **[Energy RAG Assistant](https://github.com/Charan-polineni/energy-rag-assistant)** <br> <sub>Flagship · evidence-first retrieval</sub> | BM25 by default, optional Titan embedding retrieval with a local SQLite vector index, bounded source-aware evidence, citation validation, abstention, optional Bedrock Claude extractive generation, bounded local text ingestion and a loopback HTTP API. | [Architecture & quick start](https://github.com/Charan-polineni/energy-rag-assistant#readme) · [Benchmark methodology](https://github.com/Charan-polineni/energy-rag-assistant#measure-retrieval-on-the-demo-data) · [CI history](https://github.com/Charan-polineni/energy-rag-assistant/actions) |
-| **[Fraud Detection ML Pipeline](https://github.com/Charan-polineni/fraud-detection-nn)** | 50,000 synthetic transactions, leakage-aware train/validation/test split, training-only resampling, validation-based threshold selection and held-out evaluation. | [Metrics, confusion matrix & reproduction steps](https://github.com/Charan-polineni/fraud-detection-nn#readme) |
-| **[Policy Compliance Checker](https://github.com/Charan-polineni/policy-compliance-checker)** | Deterministic plan–evaluate–report workflow, structured findings, input validation and human review boundaries. | [Architecture, demo & tests](https://github.com/Charan-polineni/policy-compliance-checker#readme) · [CI](https://github.com/Charan-polineni/policy-compliance-checker/actions) |
-
-### Inspect the implementation — code, tests & CI
-
-These links take reviewers directly to the implementation and its validation—not just project summaries.
-
-| Engineering area | Open the implementation | Open the validation |
-| --- | --- | --- |
-| **Grounded retrieval & ranking** | [BM25 source index](https://github.com/Charan-polineni/energy-rag-assistant/blob/main/source_index.py) · [evidence budgeting & citations](https://github.com/Charan-polineni/energy-rag-assistant/blob/main/context.py) | [retrieval tests](https://github.com/Charan-polineni/energy-rag-assistant/blob/main/test_source_index.py) · [benchmark code](https://github.com/Charan-polineni/energy-rag-assistant/blob/main/benchmark.py) |
-| **API contracts & safe abstention** | [HTTP API implementation](https://github.com/Charan-polineni/energy-rag-assistant/blob/main/api.py) · [answer assembly](https://github.com/Charan-polineni/energy-rag-assistant/blob/main/answer.py) | [API tests](https://github.com/Charan-polineni/energy-rag-assistant/blob/main/test_api.py) · [Python CI workflow](https://github.com/Charan-polineni/energy-rag-assistant/blob/main/.github/workflows/tests.yml) |
-| **Fraud ML evaluation discipline** | [training & validation-based model selection](https://github.com/Charan-polineni/fraud-detection-nn/blob/main/src/train.py) · [inference path](https://github.com/Charan-polineni/fraud-detection-nn/blob/main/src/predict.py) | [pipeline regression tests](https://github.com/Charan-polineni/fraud-detection-nn/blob/main/tests/test_pipeline.py) · [generated metrics](https://github.com/Charan-polineni/fraud-detection-nn/blob/main/results/metrics.json) · [CI workflow](https://github.com/Charan-polineni/fraud-detection-nn/blob/main/.github/workflows/tests.yml) |
-| **Rules-based policy workflow & human review** | [deterministic plan/evaluate/report implementation](https://github.com/Charan-polineni/policy-compliance-checker/blob/main/compliance_assistant.py) · [sample intake](https://github.com/Charan-polineni/policy-compliance-checker/blob/main/sample_vendor.json) | [input, control and CLI tests](https://github.com/Charan-polineni/policy-compliance-checker/blob/main/test_compliance_assistant.py) · [CI workflow](https://github.com/Charan-polineni/policy-compliance-checker/blob/main/.github/workflows/tests.yml) |
-
-### Selected, reproducible results
-
-| Project | Evidence | Important boundary |
-| --- | --- | --- |
-| Energy RAG | On 32 EIA articles and 64 hand-labeled questions, **BM25 reached 0.98 Hit Rate@3 and 0.92 MRR@3**; **hybrid retrieval reached 1.00 and 0.91**. [Benchmark methodology and results](https://github.com/Charan-polineni/energy-rag-assistant/blob/main/benchmarks/eia/README.md) | Questions often reuse article wording, so scores may be optimistic. The vector baseline hashes words and character fragments and is not a trained semantic model. Hybrid found every source at rank 3 while BM25 ranked sources slightly better on average. |
-| Fraud detection | On one 10,000-row synthetic test split, the validation-selected neural network recorded **0.913 F1**, **0.870 recall** and **0.997 ROC-AUC**. | Deliberately separable synthetic data; not a real-world fraud-performance claim. |
-| Compliance assistant | Tests exercise conditional controls, complete/missing evidence, malformed input and CLI behavior. | Rules-based prototype; no LLM, legal advice or automated final compliance decision. |
-
-### Energy RAG — architecture at a glance
-
-[![Energy RAG Assistant architecture](https://raw.githubusercontent.com/Charan-polineni/energy-rag-assistant/main/docs/architecture.svg)](https://github.com/Charan-polineni/energy-rag-assistant)
-
-Additional project: [Resilient API Monitor](https://github.com/Charan-polineni/resilient-api-monitor) (local service monitoring).
-
-**How to read this portfolio:** production experience is described separately in the About section; the repositories above demonstrate selected engineering patterns using synthetic or fictional data. Each project documents what is implemented, how to reproduce it, and what it does not claim.
-
-## About me
-
-I'm an AI/ML engineer with 9+ years in technology, from Python application development to machine learning and enterprise generative AI.
-
-- **Enterprise AI:** My production experience includes Claude on Amazon Bedrock, RAG pipelines, semantic search and multi-turn conversation management.
-- **Engineering:** I build Python APIs and cloud-based ML services with an emphasis on deployment, testing, monitoring and maintainability.
-- **Applied machine learning:** Loan risk scoring, fraud detection and telecom anomaly detection are core experience areas; portfolio demonstrations use synthetic data.
-- **Reliable AI:** I focus on grounded answers, retrieval evaluation, latency, cost, least-privilege access and human oversight.
-- **Currently exploring:** Agent orchestration, Model Context Protocol (MCP), and practical LLM evaluation through personal projects and ongoing learning.
-
-
-## Core technology stack
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
-![RAG](https://img.shields.io/badge/RAG-0F766E?style=flat-square)
-![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Amazon Bedrock](https://img.shields.io/badge/Amazon%20Bedrock-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
-![SageMaker](https://img.shields.io/badge/SageMaker-FF9900?style=flat-square&logo=amazonaws&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![XGBoost](https://img.shields.io/badge/XGBoost-2C6FBB?style=flat-square)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white)
-![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-
-## Engineering focus
-
-Grounded retrieval, agent orchestration, Python APIs, cloud ML and evaluation.
+[Policy Compliance Checker](https://github.com/Charan-polineni/policy-compliance-checker)
+is a deterministic vendor review prototype with human oversight.
 
 ## Certifications & learning credentials
 
